@@ -1,0 +1,1 @@
+The livery editor has issues with non-square artboard/view box sizes.
